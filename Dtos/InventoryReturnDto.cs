@@ -1,18 +1,27 @@
+using System;
+using System.ComponentModel.DataAnnotations;
+
 namespace WarehouseAPI.Dtos
 {
     public class InventoryReturnDto
     {
-        public string Name { get; set; } = string.Empty;
-        public string Category { get; set; } = string.Empty;
-        public string Ownership { get; set; } = string.Empty;
-        public string Condition { get; set; } = string.Empty;
-        public string Location { get; set; } = string.Empty;
-        public string PhotoUrl { get; set; } = string.Empty;
-        public string Description { get; set; } = string.Empty;
-        public int Quantity { get; set; }
-        public DateTime ReturnedDate { get; set; }
+        [Required]
+        public int InventoryRequestItemId { get; set; }
 
-        public string ReturnedBy { get; set; } = string.Empty;   
-        public string Department { get; set; } = string.Empty;  
+        [Required]
+        [Range(1, int.MaxValue)]
+        public int QuantityToReturn { get; set; }
+
+        [Required]
+        public int ReturnedById { get; set; }
+        
+        public string? Department { get; set; }
+
+        public DateTime? ReturnedDate { get; set; }
+        
+        [Required]
+        public string Condition { get; set; } = string.Empty;
+        
+        public string? Notes { get; set; }
     }
 }

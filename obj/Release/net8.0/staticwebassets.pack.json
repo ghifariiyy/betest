@@ -1,0 +1,65 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Miftah Ghifari\\WarehouseAPI\\wwwroot\\images\\inventory\\0fd705b0-e8fd-42d2-9344-b087365494a3_91bzi04N0IL._AC_SL1500_.jpg",
+      "PackagePath": "staticwebassets\\images\\inventory\\0fd705b0-e8fd-42d2-9344-b087365494a3_91bzi04N0IL._AC_SL1500_.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Miftah Ghifari\\WarehouseAPI\\wwwroot\\images\\logo.png",
+      "PackagePath": "staticwebassets\\images\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Miftah Ghifari\\WarehouseAPI\\wwwroot\\uploads\\inventory\\30a3e84a-2d91-4ba1-8ef6-e121e36628da_OIP.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\inventory\\30a3e84a-2d91-4ba1-8ef6-e121e36628da_OIP.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Miftah Ghifari\\WarehouseAPI\\wwwroot\\uploads\\inventory\\64ff850f-6877-4ac3-94f4-9193a34123e1_43E7KQTUK_2_13390358_LargeProductImage.jpg",
+      "PackagePath": "staticwebassets\\uploads\\inventory\\64ff850f-6877-4ac3-94f4-9193a34123e1_43E7KQTUK_2_13390358_LargeProductImage.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Miftah Ghifari\\WarehouseAPI\\wwwroot\\uploads\\inventory\\6b38f678-4fcb-4fcf-a84e-171b75521cc2_mk540-us-gallery1.png",
+      "PackagePath": "staticwebassets\\uploads\\inventory\\6b38f678-4fcb-4fcf-a84e-171b75521cc2_mk540-us-gallery1.png"
+    },
+    {
+      "Id": "C:\\Users\\Miftah Ghifari\\WarehouseAPI\\wwwroot\\uploads\\inventory\\87eecd15-763f-49bc-bddd-3b03f99f584e_Logitech_960_000371_C500_Webcam_640759.jpg",
+      "PackagePath": "staticwebassets\\uploads\\inventory\\87eecd15-763f-49bc-bddd-3b03f99f584e_Logitech_960_000371_C500_Webcam_640759.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Miftah Ghifari\\WarehouseAPI\\wwwroot\\uploads\\inventory\\b29a9b93-7036-4592-a75a-4e0a2c30ca94_48ba4539-5988-40ac-88ea-80cac5f6832f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\inventory\\b29a9b93-7036-4592-a75a-4e0a2c30ca94_48ba4539-5988-40ac-88ea-80cac5f6832f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Miftah Ghifari\\WarehouseAPI\\wwwroot\\uploads\\inventory\\da6b104a-daf1-4b8f-a2ce-5180998aade5_61jBnY6paeL._AC_SL1500_.jpg",
+      "PackagePath": "staticwebassets\\uploads\\inventory\\da6b104a-daf1-4b8f-a2ce-5180998aade5_61jBnY6paeL._AC_SL1500_.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Miftah Ghifari\\WarehouseAPI\\wwwroot\\uploads\\laptops\\0d81c2a1-54b6-4bb8-9af8-980a0df74dc7_P4P60EA_1_LargeProductImage.jpg",
+      "PackagePath": "staticwebassets\\uploads\\laptops\\0d81c2a1-54b6-4bb8-9af8-980a0df74dc7_P4P60EA_1_LargeProductImage.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Miftah Ghifari\\WarehouseAPI\\wwwroot\\uploads\\laptops\\40eef9f6-1698-4f9f-a376-c8d737848cde_eb70f9fa355643579c1113498b5bf8dd~.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\laptops\\40eef9f6-1698-4f9f-a376-c8d737848cde_eb70f9fa355643579c1113498b5bf8dd~.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Miftah Ghifari\\WarehouseAPI\\wwwroot\\uploads\\laptops\\51d10011-44b1-4bcc-9be9-d51a9bad69cb_P4P60EA_1_LargeProductImage.jpg",
+      "PackagePath": "staticwebassets\\uploads\\laptops\\51d10011-44b1-4bcc-9be9-d51a9bad69cb_P4P60EA_1_LargeProductImage.jpg"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.WarehouseAPI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.build.WarehouseAPI.props",
+      "PackagePath": "build\\WarehouseAPI.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.WarehouseAPI.props",
+      "PackagePath": "buildMultiTargeting\\WarehouseAPI.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildTransitive.WarehouseAPI.props",
+      "PackagePath": "buildTransitive\\WarehouseAPI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using WarehouseAPI.Models;
+using WarehouseAPI.ViewModels;
 
 namespace WarehouseAPI.Data
 {
@@ -33,6 +34,13 @@ namespace WarehouseAPI.Data
                 .WithMany()
                 .HasForeignKey(r => r.InventoryItemId)
                 .OnDelete(DeleteBehavior.Restrict);
+            
+            modelBuilder.Entity<InventoryRequestReportViewModel>().HasNoKey().ToView(null);
+            modelBuilder.Entity<InventoryReturnReportViewModel>().HasNoKey().ToView(null);
+            modelBuilder.Entity<InkRequestReportViewModel>().HasNoKey().ToView(null);
+            modelBuilder.Entity<LaptopReportViewModel>().HasNoKey().ToView(null);
+            modelBuilder.Entity<LaptopAssignmentReportViewModel>().HasNoKey().ToView(null);
+            modelBuilder.Entity<LaptopReturnReportViewModel>().HasNoKey().ToView(null);
         }
     }
 }

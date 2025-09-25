@@ -18,6 +18,8 @@ namespace WarehouseAPI.Models
         public int InventoryId { get; set; }
         public int Quantity { get; set; }
 
+        public bool IsActive { get; set; } = true;
+
         public InventoryRequest? Request { get; set; }
 
         public InventoryItem? InventoryItem { get; set; }

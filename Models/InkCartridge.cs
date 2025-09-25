@@ -9,6 +9,7 @@ namespace WarehouseAPI.Models
         public int Quantity { get; set; }
         public string PrinterModel { get; set; } = string.Empty;
         public DateTime DateAdded { get; set; } = DateTime.Now;
+        public DateTime CreatedAt { get; set; }
         public int DisplayOrder { get; set; }
     }
 }
