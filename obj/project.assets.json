@@ -4835,11 +4835,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Miftah Ghifari\\WarehouseAPI\\WarehouseAPI.csproj",
-      "projectName": "WarehouseAPI",
-      "projectPath": "C:\\Users\\Miftah Ghifari\\WarehouseAPI\\WarehouseAPI.csproj",
+      "projectUniqueName": "c:\\Users\\Miftah Ghifari\\WarehouseAPI\\tempCodeRunnerFile.csproj",
+      "projectName": "tempCodeRunnerFile",
+      "projectPath": "c:\\Users\\Miftah Ghifari\\WarehouseAPI\\tempCodeRunnerFile.csproj",
       "packagesPath": "C:\\Users\\Miftah Ghifari\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Miftah Ghifari\\WarehouseAPI\\obj\\",
+      "outputPath": "c:\\Users\\Miftah Ghifari\\WarehouseAPI\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Miftah Ghifari\\AppData\\Roaming\\NuGet\\NuGet.Config"
